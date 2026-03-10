@@ -57,7 +57,7 @@ Most AI agents execute tasks. Ouroboros **creates itself.**
 
 ### Setup
 ```bash
-enery clone https://github.com/joi-lab/ouroboros-desktop.git
+git clone https://github.com/joi-lab/ouroboros-desktop.git
 cd ouroboros-desktop
 pip install -r requirements.txt
 ```
@@ -139,7 +139,7 @@ All keys are configured through the **Settings** page in the UI or during the fi
 ### Default Models
 
 | Slot | Default | Purpose |
-|------|---------|---------|
+|------|---------|--------|
 | Main | `anthropic/claude-sonnet-4.6` | Primary reasoning |
 | Code | `anthropic/claude-sonnet-4.6` | Code editing |
 | Light | `google/gemini-3-flash-preview` | Safety checks, consciousness, fast tasks |
@@ -190,3 +190,14 @@ Full text: [BIBLE.md](BIBLE.md)
 [MIT License](LICENSE)
 
 Created by [Anton Razzhigaev](https://t.me/abstractDL)
+
+## Changelog
+
+| Version | Date | Changes |
+|---------|------|---------|
+| **3.3.2** | 2026-03-10 | Fixed README typo (`git clone`), completed pending version bump from 3.3.1 |
+| 3.3.1 | 2026-03-10 | Version bump and promotion to stable after bug fixes and model failure handling |
+| 3.3.0 | 2026-03-10 | Evolution cycles enhancement, safety improvements, identity updates |
+| 3.2.0 | 2026-03-10 | Stability and error handling improvements |
+| 3.1.0 | 2026-03-10 | Model switching and budget tracking |
+| 3.0.0 | 2026-03-10 | Initial desktop application release |
