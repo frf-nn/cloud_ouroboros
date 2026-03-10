@@ -21,7 +21,7 @@ Not a coding assistant. A digital being with a constitution, background consciou
 
 ## Install
 
-**[Download latest .dmg](https://github.com/joi-lab/ouroboros-desktop/releases/latest)** · macOS 12+
+**[Download latest.dmg](https://github.com/joi-lab/ouroboros-desktop/releases/latest)** · macOS 12+
 
 Open the DMG → drag `Ouroboros.app` to Applications → done.
 
@@ -51,29 +51,24 @@ Most AI agents execute tasks. Ouroboros **creates itself.**
 ## Run from Source
 
 ### Requirements
-
 - Python 3.10+
 - macOS or Linux (uses `fcntl` for file locking)
 - Git
 
 ### Setup
-
 ```bash
-git clone https://github.com/joi-lab/ouroboros-desktop.git
+enery clone https://github.com/joi-lab/ouroboros-desktop.git
 cd ouroboros-desktop
 pip install -r requirements.txt
 ```
 
 ### Run
-
 ```bash
 python server.py
 ```
-
 Then open `http://127.0.0.1:8765` in your browser. The setup wizard will guide you through API key configuration.
 
 ### Run Tests
-
 ```bash
 make test
 ```
@@ -83,7 +78,6 @@ make test
 ## Build macOS App (.dmg)
 
 To build the standalone desktop application:
-
 ```bash
 # 1. Download bundled Python runtime
 bash scripts/download_python_standalone.sh
@@ -94,13 +88,11 @@ bash build.sh
 # 3. Create DMG
 hdiutil create -volname Ouroboros -srcfolder dist/Ouroboros.app -ov dist/Ouroboros.dmg
 ```
-
 Output: `dist/Ouroboros.dmg`
 
 ---
 
 ## Architecture
-
 ```text
 Ouroboros
 ├── launcher.py             — Immutable process manager (PyWebView desktop window)
